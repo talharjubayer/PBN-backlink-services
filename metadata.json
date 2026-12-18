@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Links",
+  "description": "PBN backlinks service built on verified organic traffic, aged hand-vetted domains, isolated hosting, and transparent per-link pricing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
